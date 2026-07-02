@@ -40,9 +40,9 @@ canvas {
   top: max(12px, env(safe-area-inset-top));
   left: 50%;
   transform: translateX(-50%);
-  width: min(920px, calc(100vw - 24px));
+  width: min(1080px, calc(100vw - 24px));
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 8px;
   pointer-events: none;
 }
